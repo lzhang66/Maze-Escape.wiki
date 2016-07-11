@@ -56,14 +56,11 @@ Motion of the ball controlled by swipe gestures (up, down, left or right)
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_
 * Enable swipe gestures, design the easiest levels and add the key&door feature and trap. Add the view-blocker&torch feature if possible. 
 
 #### Week 2
-_finishing a playable build_
 * Complete the blocker feature, add key piece and teleport features, code all the features added and complete the playable version.
 
 #### Week 3
@@ -73,11 +70,9 @@ _finishing a playable build_
 * Add the start menu and the level-selection menu. Add pause button and time counter to the game scene. Enable fastest escape record. 
 
 #### Week 5
-_starting the polish_
 * Animations, sound effects, user testing and adjustments. 
 
 #### Week 6
-_submitting to the App Store_
-* Social features (optional), more user testing, final polishing. 
+* Social features (optional), more user testing, final polishing, submitting to app store. 
 
 [Back to top ^](#)
