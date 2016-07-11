@@ -36,11 +36,11 @@ A typical level would contain a locked door before the exit, a key and traps. In
 
 #### Scenes
 * The start menu
-Contains a start button that leads to the Game scene that contains the highest level unlocked and a "levels" button that leads to the level-selection scene
+  * Contains a start button that leads to the Game scene that contains the highest level unlocked and a "levels" button that leads to the level-selection scene
 * Level-selection
-Contains ordered buttons that leads to the game scene with increasing levels. 
+  * Contains ordered buttons that leads to the game scene with increasing levels. 
 * Game
-The Game scene contains a blue circle that represents the player, a camera node, a level node and a reference node, all of which are at the center. The maze for specific levels can be added to the level node. The reference node refers to an image that blocks the scene except the circular area around the blue circle. 
+  * Contains a blue circle that represents the player, a camera node, a level node and a reference node, all of which are at the center. The maze for specific levels can be added to the level node. The reference node refers to an image that blocks the scene except the circular area around the blue circle. 
 
 #### Controls/Input
 Motion of the ball controlled by swipe gestures (up, down, left or right)
