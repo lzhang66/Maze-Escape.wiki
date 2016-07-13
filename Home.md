@@ -58,21 +58,18 @@ Motion of the ball controlled by swipe gestures (up, down, left or right)
 ### MVP Milestones
 
 #### Week 1
-* Enable swipe gestures, design the easiest levels and add the key&door feature and trap. Add the view-blocker&torch feature if possible. 
+* Enable swipe gestures, design the easiest levels (and one hardest level) and add the key&door,trap and view-blocker&torch features.
 
-#### Week 2
-* Complete the blocker feature, add key piece and teleport features, code all the features added and complete the playable version.
+#### Week 2 (now)
+* Add key piece and teleport features, debug and complete the playable version. Design more levels and complete simple tutorial. 
 
 #### Week 3
-* Design more levels and complete simple tutorial. 
-
-#### Week 4
 * Add the start menu and the level-selection menu. Add pause button and time counter to the game scene. Enable fastest escape record. 
 
-#### Week 5
+#### Week 4
 * Animations, sound effects, user testing and adjustments. 
 
-#### Week 6
+#### Week 5
 * Social features (optional), more user testing, final polishing, submitting to app store. 
 
 [Back to top ^](#)
