@@ -60,11 +60,11 @@ Motion of the ball controlled by swipe gestures (up, down, left or right)
 #### Week 1
 * Enable swipe gestures, design the easiest levels (and one hardest level) and add the key&door,trap and view-blocker&torch features.
 
-#### Week 2 (now)
-* Add key piece and teleport features, debug and complete the playable version. Design more levels and complete simple tutorial. 
+#### Week 2 
+* Add key piece and teleport features. Design more levels and complete simple tutorial. 
 
-#### Week 3
-* Add the start menu and the level-selection menu. Add pause button and time counter to the game scene. Enable fastest escape record. 
+#### Week 3 (now)
+* Add levels, 10 levels total. Add the start menu and the level-selection menu. Add pause button and time counter to the game scene. Enable fastest escape record in the selection menu. 
 
 #### Week 4
 * Animations, sound effects, user testing and adjustments. 
